@@ -16,10 +16,6 @@ This project provides a collection of scripts for basic drone movements, keyboar
 - **pygame** for keyboard input handling
 - **numpy** for numerical operations
 
-> **Warning:**  
-> Please ensure you are using the latest versions of all dependencies, especially `djitellopy` and `OpenCV`, for security and compatibility.  
-> Some scripts may reference older APIs or methods.
-
 ---
 
 ## Project Architecture
